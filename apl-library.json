@@ -1,20 +1,20 @@
 {
-  "name": "mapie",
-  "package": "MAPIE",
-  "version": "1.0.0",
-  "title": "مكتبة mapie — مكتبة mapie للغة APL للغة APL",
-  "description": "مكتبة mapie للغة APL. كلمات عربية للغة APL تلف حزمة mapie.",
-  "entry": "mapie_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "MAPIE"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mapie"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mapie"
+ "name": "mapie",
+ "package": "MAPIE",
+ "version": "1.0.0",
+ "title": "مكتبة mapie للغة APL",
+ "description": "مكتبة mapie للغة APL. كلمات عربية للغة APL تلف حزمة mapie.",
+ "entry": "mapie_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "MAPIE"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mapie"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mapie"
 }
